@@ -1,0 +1,1 @@
+Esse é um trabalho para a disciplina de Organização e Recuperação de Informações, do curso de Engenharia da Computação da UFSCar. Seu objetivo é criar uma aplicação real de índices para arquivos. Para isso, está sendo desenvolvido um site de jogos que utiliza índices para busca dos dados dos produtos.
